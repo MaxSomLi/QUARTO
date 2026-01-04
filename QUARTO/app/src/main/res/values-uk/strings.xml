@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QUARTO</string>
+    <string name="create">СТВОРИТИ</string>
+    <string name="pass">ПАРОЛЬ</string>
+    <string name="join">ПРИЄДНАТИСЬ</string>
+    <string name="copy">СКОПІЮВАТИ</string>
+</resources>
